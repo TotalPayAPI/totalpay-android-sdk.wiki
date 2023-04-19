@@ -1,4 +1,4 @@
-![](https://github.com/TotalPayAPI/totalpay-android-sdk/blob/main/media/logo_516.png)
+![](https://github.com/TotalPayAPI/totalpay-android-sdk/media/logo_516.png)
 
 Website: https://totalpay.global  
 Phone: [+971 44 578 506](tel:+97144578506)  
