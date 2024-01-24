@@ -4,4 +4,4 @@
   </a>
 </p>
 
-The TotalPay Android SDK - https://totalpay.global
+TotalPay Android SDK - https://totalpay.global
